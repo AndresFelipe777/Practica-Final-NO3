@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(43, 43, 43);
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 400px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    padding: 10px 10px 10px 10px;
+    color: white;
+    text-align: center;
+    
+}
+h1{
+    text-align: center;
+   padding: 15px 0px 30px 0px;
+}
+
+img{
+    width: 300px;
+    height: 240px;
+    padding: 10px;
+    text-align: center;
+}
+.mini01{
+    grid-column: 1, 2;
+    grid-row: 1, 2;
+}
+.mini02{
+    grid-column: 1, 2;
+    grid-row: 2, 3;
+}
+.mini03{
+    grid-column: 1, 2;
+    grid-row: 3, 4;
+}
+
+.mini04{
+    grid-column: 1, 2;
+    grid-row: 3, 4;
+}
+
+.mini05{
+    grid-column: 1, 2;
+    grid-row: 3, 4;
+}
+
+.mini06{
+    grid-column: 1, 2;
+    grid-row: 3, 4;
+}
